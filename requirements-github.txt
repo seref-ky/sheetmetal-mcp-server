@@ -1,0 +1,3 @@
+strip-layout-nesting-cli @ git+https://github.com/seref-ky/strip-layout-nesting-cli.git@0cdded96bcc0d7568439ca7a39e84813b76fd548
+dxf-laser-qa-verifier @ git+https://github.com/seref-ky/dxf-laser-qa-verifier.git@9e4cf8e06ec75ad43e8a0cc57873d6fa53d90749
+step-brep-dfm-checker @ git+https://github.com/seref-ky/step-brep-dfm-checker.git@c19269329829ac36a7f1c51d9aaa82c8f9d68b04
